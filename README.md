@@ -9,6 +9,10 @@ Nuova implementazione da zero del progetto Android.
 - Stack: Kotlin, Android SDK, Jetpack Compose
 - Approccio: locale-first; nessun backend o account obbligatorio.
 
+## Specifica completa
+
+La specifica funzionale, tecnica, di sicurezza e di collaudo è in [docs/JARVIS_SPEC.md](docs/JARVIS_SPEC.md). Le funzioni elencate sono obiettivi: non sono da considerare implementate finché non superano i test indicati.
+
 ## Funzioni previste
 - HUD blu/nero con nucleo animato.
 - Launcher Android selezionabile come Home predefinita, app drawer, ricerca e preferiti.
