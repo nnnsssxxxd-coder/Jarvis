@@ -189,7 +189,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
         else status = "SINTESI VOCALE NON PRONTA"
     }
 
-    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults)
         if (requestCode == 41 && grantResults.firstOrNull() == PackageManager.PERMISSION_GRANTED) beginListening()
         else if (requestCode == 41) status = "PERMESSO MICROFONO NEGATO"
